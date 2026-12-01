@@ -82,6 +82,8 @@ details dd{margin:2px 0 0;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.flow li{transition:none}}
 @media (max-width:900px){.flow{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.flow{grid-template-columns:1fr}}
+.arch{font-size:13px;font-weight:400;color:var(--muted)}
+.card .links span{display:block}
 </style>
 </head>
 <body>
@@ -105,7 +107,7 @@ details dd{margin:2px 0 0;color:var(--muted)}
 
 <section id="work">
 <h2>Selected work</h2>
-<p class="sub">Public pages are linked. Internal tools are described at a high level.</p>
+<p class="sub">Public pages are linked, with an archived copy beside each one. Written as published, December 2026; other sites may change these pages later. Internal tools are described at a high level.</p>
 <div class="chips" role="group" aria-label="Filter work by topic">
 <button class="chip" data-f="all" aria-pressed="true">All</button>
 <button class="chip" data-f="ai" aria-pressed="false">AI and automation</button>
@@ -128,21 +130,21 @@ details dd{margin:2px 0 0;color:var(--muted)}
 <dt>Problem</dt><dd>A brand-new feature needed documentation within one week, for a Google Cloud VP’s conference presentation.</dd>
 <dt>Approach</dt><dd>I worked directly with engineering, wrote the concept guide, and set up the product’s documentation variables from scratch.</dd>
 <dt>Result</dt><dd>The documentation was ready in a week and unblocked the presentation.</dd></dl></details>
-<div class="links"><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/policies/token-management-overview">Read the overview →</a></div></article>
+<div class="links"><span><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/policies/token-management-overview">Read the overview →</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/policies/token-management-overview" title="Archived copy on the Wayback Machine">archived copy</a></span></div></article>
 <article class="card" data-cat="security"><p class="tag">Content strategy</p><h3>Firewall logging overhaul</h3>
 <p>Two kinds of firewall logging, one confusing set of docs. I split the topic into two clear sections.</p>
 <details><summary>Read the case study</summary><dl>
 <dt>Problem</dt><dd>As the product moved from VPC firewall rules to firewall policies, customers and support kept mixing up the two logging types.</dd>
 <dt>Approach</dt><dd>I reviewed all the firewall docs, wrote a content plan that separated the two, agreed it with support, and overhauled about eight pages with updated cross-references.</dd>
 <dt>Result</dt><dd>Customer confusion about the two logging types declined afterward.</dd></dl></details>
-<div class="links"><a href="https://docs.cloud.google.com/firewall/docs/firewall-policy-rules-logging-overview">Firewall policy logging →</a><a href="https://docs.cloud.google.com/firewall/docs/vpc-firewall-rules-logging-overview">VPC firewall logging →</a></div></article>
+<div class="links"><span><a href="https://docs.cloud.google.com/firewall/docs/firewall-policy-rules-logging-overview">Firewall policy logging →</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/firewall/docs/firewall-policy-rules-logging-overview" title="Archived copy on the Wayback Machine">archived copy</a></span><span><a href="https://docs.cloud.google.com/firewall/docs/vpc-firewall-rules-logging-overview">VPC firewall logging →</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/firewall/docs/vpc-firewall-rules-logging-overview" title="Archived copy on the Wayback Machine">archived copy</a></span></div></article>
 <article class="card" data-cat="sovereign security"><p class="tag">Sovereign cloud</p><h3>Cloud NGFW in Cloud de Confiance</h3>
 <p>A page telling Trusted Partner Cloud customers which firewall features are and are not supported.</p>
 <details><summary>Read the case study</summary><dl>
 <dt>Problem</dt><dd>Customers of the sovereign cloud offering needed a clear answer on what is supported.</dd>
 <dt>Approach</dt><dd>I wrote the differences page, worked with engineers and PMs to finalize the supported-feature list, and used Jinja tags and variables to hide unsupported and region-specific content.</dd>
 <dt>Result</dt><dd>Those customers see only the features that apply to them.</dd></dl></details>
-<div class="links"><a href="https://documentation.s3ns.fr/firewall/docs/tpc-differences">Read the page →</a></div></article>
+<div class="links"><span><a href="https://documentation.s3ns.fr/firewall/docs/tpc-differences">Read the page →</a> <a class="arch" href="https://web.archive.org/web/https://documentation.s3ns.fr/firewall/docs/tpc-differences" title="Archived copy on the Wayback Machine">archived copy</a></span></div></article>
 <article class="card" data-cat="migration"><p class="tag">Docs migration</p><h3>Spectrum Access System</h3>
 <p>Moved a support-site doc set into cloud.google.com (96 files) within three months of joining.</p>
 <details><summary>Read the case study</summary><dl>
@@ -151,9 +153,9 @@ details dd{margin:2px 0 0;color:var(--muted)}
 <dt>Result</dt><dd>96 files migrated into cloud.google.com.</dd></dl></details></article>
 <article class="card" data-cat="tutorials ai"><p class="tag">Tutorials</p><h3>Google Cloud codelabs</h3>
 <p>Co-authored two hands-on codelabs: turning raw data into forecasts with AI agents, and securing an app with the Google Cloud Developer plugin in Antigravity.</p>
-<div class="links"><a href="https://codelabs.developers.google.com/next26/gen-keynote/raw-data-forecasting">Raw data to forecasting →</a><a href="https://codelabs.developers.google.com/secure-app-cloud-dev-plugin-agy">Secure an app in Antigravity →</a></div></article>
+<div class="links"><span><a href="https://codelabs.developers.google.com/next26/gen-keynote/raw-data-forecasting">Raw data to forecasting →</a> <a class="arch" href="https://web.archive.org/web/https://codelabs.developers.google.com/next26/gen-keynote/raw-data-forecasting" title="Archived copy on the Wayback Machine">archived copy</a></span><span><a href="https://codelabs.developers.google.com/secure-app-cloud-dev-plugin-agy">Secure an app in Antigravity →</a> <a class="arch" href="https://web.archive.org/web/https://codelabs.developers.google.com/secure-app-cloud-dev-plugin-agy" title="Archived copy on the Wayback Machine">archived copy</a></span></div></article>
 </div>
-<p class="more">More public docs: <a href="https://docs.cloud.google.com/firewall/docs/tags-firewalls-overview">secure tags</a>, <a href="https://docs.cloud.google.com/firewall/docs/about-wildfire">Advanced malware sandbox</a>, and the <a href="https://docs.cloud.google.com/architecture/agentic-ai-cross-cloud-analytics">Architecture Center article</a> I contributed to.</p>
+<p class="more">More public docs: <span><a href="https://docs.cloud.google.com/firewall/docs/tags-firewalls-overview">secure tags</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/firewall/docs/tags-firewalls-overview" title="Archived copy on the Wayback Machine">archived copy</a></span>, <span><a href="https://docs.cloud.google.com/firewall/docs/about-wildfire">Advanced malware sandbox</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/firewall/docs/about-wildfire" title="Archived copy on the Wayback Machine">archived copy</a></span>, and the <span><a href="https://docs.cloud.google.com/architecture/agentic-ai-cross-cloud-analytics">Architecture Center article</a> <a class="arch" href="https://web.archive.org/web/https://docs.cloud.google.com/architecture/agentic-ai-cross-cloud-analytics" title="Archived copy on the Wayback Machine">archived copy</a></span> I contributed to.</p>
 </section>
 
 
